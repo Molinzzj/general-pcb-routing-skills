@@ -70,6 +70,7 @@ cp -r skills/* /path/to/your-workspace/.gemini/skills/
 | 19 | PCB 位号丝印排版 | [`skills/pcb-silkscreen-placement`](skills/pcb-silkscreen-placement/SKILL.md) | 原理图位号/极性核对、PCB收尾丝印排版与DFM可制造性审查 | ✅ 已收录 |
 | 20 | PCB 密集过孔排布 | [`skills/pcb-dense-via-array`](skills/pcb-dense-via-array/SKILL.md) | 原理图高密度总线/引脚分组约束及 PCB 密集扇出、多层板反焊盘与通道审查 | ✅ 已收录 |
 | 21 | PCB 网络分类与约束 | [`skills/pcb-net-classification`](skills/pcb-net-classification/SKILL.md) | 原理图 Net Class 分组、上下拉/收发器/安规标注与 PCB 规则建立 | ✅ 已收录 |
+| 22 | PCB 电流与线宽 | [`skills/pcb-current-trace-width`](skills/pcb-current-trace-width/SKILL.md) | 原理图大电流网络与铜厚预约束、PCB IPC-2152 线宽/温升核查与并联过孔数量计算 | ✅ 已收录 |
 
 ## 贡献与提交规范
 
