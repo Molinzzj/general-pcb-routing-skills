@@ -53,6 +53,7 @@ cp -r skills/* /path/to/your-workspace/.gemini/skills/
 | 2 | PCB 电源过孔放置 | [`skills/pcb-power-via-placement`](skills/pcb-power-via-placement/SKILL.md) | 电源网络载流标注、换层过孔并联排布、防电流回环与大电流铜皮过渡 | ✅ 已收录 |
 | 3 | PCB 板边地过孔 | [`skills/pcb-board-edge-gnd-vias`](skills/pcb-board-edge-gnd-vias/SKILL.md) | 板边 GND 缝合过孔屏蔽 EMI、降接地阻抗、散热与机械加固规范 | ✅ 已收录 |
 | 4 | PCB 常见丝印标识 | [`skills/pcb-silkscreen-designators`](skills/pcb-silkscreen-designators/SKILL.md) | 原理图元件位号前缀统一、认证/无铅/ESD/环保丝印标识规范 | ✅ 已收录 |
+| 5 | PCB 布局设计指导 | [`skills/pcb-layout-guidance`](skills/pcb-layout-guidance/SKILL.md) | 原理图模块化分区、布局六原则、接口/晶振/去耦电容空间排布与常见错误审查 | ✅ 已收录 |
 
 ## 贡献与提交规范
 
