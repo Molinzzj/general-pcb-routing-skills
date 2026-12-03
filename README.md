@@ -66,6 +66,7 @@ cp -r skills/* /path/to/your-workspace/.gemini/skills/
 | 15 | PCB 电容过孔扇出 | [`skills/pcb-capacitor-via-fanout`](skills/pcb-capacitor-via-fanout/SKILL.md) | 原理图去耦电容归属标注、滤波顺序规划及 PCB 去耦电容过孔扇出与 PI 审查 | ✅ 已收录 |
 | 16 | PCB 热焊盘与散热过孔 | [`skills/pcb-thermal-pad-and-vias`](skills/pcb-thermal-pad-and-vias/SKILL.md) | 原理图裸露焊盘网络确认与散热标注、PCB QFN/功率器件热焊盘过孔阵列与防漏锡工艺选型 | ✅ 已收录 |
 | 17 | PCB 相邻层正交布线 | [`skills/pcb-orthogonal-layer-routing`](skills/pcb-orthogonal-layer-routing/SKILL.md) | 原理图快边沿网络分级、多层板相邻信号层走线规划与串扰审查 | ✅ 已收录 |
+| 18 | PCB 孤铜消除与锚定 | [`skills/pcb-copper-island-mitigation`](skills/pcb-copper-island-mitigation/SKILL.md) | 铺铜防死铜规则设置、密集引脚修整、EMI/ESD 及 DFM 审查 | ✅ 已收录 |
 
 ## 贡献与提交规范
 
