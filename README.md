@@ -50,6 +50,7 @@ cp -r skills/* /path/to/your-workspace/.gemini/skills/
 | # | 专题板块 | Skill 目录 | 适用场景 | 状态 |
 |---|---------|-----------|---------|------|
 | 1 | PCB 常用拓扑结构 | [`skills/pcb-signal-topology`](skills/pcb-signal-topology/SKILL.md) | 原理图端接预留、点对点/菊花链/Fly-by/星型/远端簇/T型拓扑规划与布线 | ✅ 已收录 |
+| 2 | PCB 电源过孔放置 | [`skills/pcb-power-via-placement`](skills/pcb-power-via-placement/SKILL.md) | 电源网络载流标注、换层过孔并联排布、防电流回环与大电流铜皮过渡 | ✅ 已收录 |
 
 ## 贡献与提交规范
 
