@@ -79,6 +79,7 @@ cp -r skills/* /path/to/your-workspace/.gemini/skills/
 | 28 | PCB 安全间距与DFM | [`skills/pcb-safety-spacing`](skills/pcb-safety-spacing/SKILL.md) | 原理图铜厚/高密冲突预判、PCB DRC间距基线(4~11.8mil)、标准孔径与20H平面内缩核查 | ✅ 已收录 |
 | 29 | PCB 天线区域过孔缝合 | [`skills/pcb-antenna-area-via-stitching`](skills/pcb-antenna-area-via-stitching/SKILL.md) | 原理图 RF 匹配/净空约束、50Ω 共面馈线与天线参考地缝合过孔排布 | ✅ 已收录 |
 | 30 | PCB 盘中孔设计 | [`skills/pcb-via-in-pad`](skills/pcb-via-in-pad/SKILL.md) | 原理图细间距 BGA/散热焊盘工艺预判及 PCB 盘中孔尺寸与塞孔填平审查 | ✅ 已收录 |
+| 31 | PCB 电压安全规范 | [`skills/pcb-voltage-creepage-clearance`](skills/pcb-voltage-creepage-clearance/SKILL.md) | 原理图强弱电隔离定级与高压标注、PCB电气间隙(空气)/爬电距离(FR-4 IIIa)核查与隔离带净空 | ✅ 已收录 |
 
 ## 贡献与提交规范
 
