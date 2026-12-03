@@ -52,6 +52,7 @@ cp -r skills/* /path/to/your-workspace/.gemini/skills/
 | 1 | PCB 常用拓扑结构 | [`skills/pcb-signal-topology`](skills/pcb-signal-topology/SKILL.md) | 原理图端接预留、点对点/菊花链/Fly-by/星型/远端簇/T型拓扑规划与布线 | ✅ 已收录 |
 | 2 | PCB 电源过孔放置 | [`skills/pcb-power-via-placement`](skills/pcb-power-via-placement/SKILL.md) | 电源网络载流标注、换层过孔并联排布、防电流回环与大电流铜皮过渡 | ✅ 已收录 |
 | 3 | PCB 板边地过孔 | [`skills/pcb-board-edge-gnd-vias`](skills/pcb-board-edge-gnd-vias/SKILL.md) | 板边 GND 缝合过孔屏蔽 EMI、降接地阻抗、散热与机械加固规范 | ✅ 已收录 |
+| 4 | PCB 常见丝印标识 | [`skills/pcb-silkscreen-designators`](skills/pcb-silkscreen-designators/SKILL.md) | 原理图元件位号前缀统一、认证/无铅/ESD/环保丝印标识规范 | ✅ 已收录 |
 
 ## 贡献与提交规范
 
