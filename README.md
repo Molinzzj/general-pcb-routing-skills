@@ -59,6 +59,7 @@ cp -r skills/* /path/to/your-workspace/.gemini/skills/
 | 8 | PCB 3W 与 20H 规则 | [`skills/pcb-3w-20h-rules`](skills/pcb-3w-20h-rules/SKILL.md) | 2W/3W/10W 信号串扰隔离间距、蛇形线间距与 20H/100H 电源平面内缩规范 | ✅ 已收录 |
 | 9 | 电源作为参考平面 | [`skills/pcb-power-reference-plane`](skills/pcb-power-reference-plane/SKILL.md) | 电源层作为 AC 参考平面的四个前置条件、地/电选型对比与跨层缝合电容约束 | ✅ 已收录 |
 | 10 | 信号回流路径 | [`skills/pcb-return-current-path`](skills/pcb-return-current-path/SKILL.md) | 原理图去耦/跨分割桥接电容预留、连续参考平面规划与抗 EMI 走线审查 | ✅ 已收录 |
+| 11 | PCB 通孔寄生效应 | [`skills/pcb-through-hole-via-effects`](skills/pcb-through-hole-via-effects/SKILL.md) | 原理图高速网络过孔等级与Stub预约束、PCB换层过孔寄生C/L控制与回流/对称检查 | ✅ 已收录 |
 
 ## 贡献与提交规范
 
