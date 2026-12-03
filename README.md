@@ -62,6 +62,7 @@ cp -r skills/* /path/to/your-workspace/.gemini/skills/
 | 11 | PCB 通孔寄生效应 | [`skills/pcb-through-hole-via-effects`](skills/pcb-through-hole-via-effects/SKILL.md) | 原理图高速网络过孔等级与Stub预约束、PCB换层过孔寄生C/L控制与回流/对称检查 | ✅ 已收录 |
 | 12 | PCB 铺铜基础 | [`skills/pcb-copper-pour-basics`](skills/pcb-copper-pour-basics/SKILL.md) | 数字/模拟铺铜选型、全填充与网格权衡及射频天线净空约束 | ✅ 已收录 |
 | 13 | PCB 铺铜战略与尖角防护 | [`skills/pcb-copper-pour-strategy`](skills/pcb-copper-pour-strategy/SKILL.md) | 原理图散热/阻抗/高压预约束、铺铜回流规划、两层板顶层铺铜决策及尖角铜箔消除 | ✅ 已收录 |
+| 14 | PCB 开尔文走线 | [`skills/pcb-kelvin-connection`](skills/pcb-kelvin-connection/SKILL.md) | 原理图高/低侧采样与差分网络预留、毫欧级采样电阻四线分离走线审查 | ✅ 已收录 |
 
 ## 贡献与提交规范
 
