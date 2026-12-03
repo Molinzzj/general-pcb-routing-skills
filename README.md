@@ -68,6 +68,7 @@ cp -r skills/* /path/to/your-workspace/.gemini/skills/
 | 17 | PCB 相邻层正交布线 | [`skills/pcb-orthogonal-layer-routing`](skills/pcb-orthogonal-layer-routing/SKILL.md) | 原理图快边沿网络分级、多层板相邻信号层走线规划与串扰审查 | ✅ 已收录 |
 | 18 | PCB 孤铜消除与锚定 | [`skills/pcb-copper-island-mitigation`](skills/pcb-copper-island-mitigation/SKILL.md) | 铺铜防死铜规则设置、密集引脚修整、EMI/ESD 及 DFM 审查 | ✅ 已收录 |
 | 19 | PCB 位号丝印排版 | [`skills/pcb-silkscreen-placement`](skills/pcb-silkscreen-placement/SKILL.md) | 原理图位号/极性核对、PCB收尾丝印排版与DFM可制造性审查 | ✅ 已收录 |
+| 20 | PCB 密集过孔排布 | [`skills/pcb-dense-via-array`](skills/pcb-dense-via-array/SKILL.md) | 原理图高密度总线/引脚分组约束及 PCB 密集扇出、多层板反焊盘与通道审查 | ✅ 已收录 |
 
 ## 贡献与提交规范
 
