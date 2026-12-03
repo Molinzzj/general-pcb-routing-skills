@@ -1,0 +1,60 @@
+# General PCB Routing Skills
+
+面向 AI Agent（Antigravity / Gemini / Claude / Codex 等）的**通用硬件工程 PCB 原理图布线预约束与布局走线 Skill 集合**。
+
+本项目将经典 PCB 布局、走线、叠层、电源地、回流路径、过孔、铺铜、散热、安规与可制造性（DFM）知识蒸馏为结构化、命令式、可执行、可审查的 `SKILL.md` 规范，帮助 AI 在**绘制电路图（原理图连接规划与布线约束预留）**以及**后续 PCB 布局走线与设计评审**时严格遵守工程约束。
+
+## 设计原则
+
+- **去平台化通识规范**：剥离特定 EDA 工具菜单/快捷键、专属图层名、商城库编号与单一厂商工艺营销内容，仅保留跨 EDA（KiCad、Altium Designer、Allegro、PADS 等）与跨板厂通用的电磁物理规律、信号/电源完整性（SI/PI）与 DFM/EMC 规则。
+- **双阶段工程闭环**：每个 Skill 均覆盖**阶段一：电路图绘制与布线预约束**和**阶段二：PCB 布局与走线执行规则**，防止原理图阶段漏留关键器件或网络属性导致后期无法布线。
+- **量化与可视化还原**：保留关键量化参数（如 3W/20H、过孔孔径/载流、爬电距离、散热焊盘比例等），并还原空间拓扑与正误对照要点。
+- **即查即检**：每个 Skill 末尾内置布线前/布线后自检清单。
+
+## 目录结构
+
+```text
+general-pcb-routing-skills/
+├── README.md
+├── LICENSE
+├── .gitignore
+└── skills/
+    ├── README.md
+    └── <kebab-case-skill-name>/
+        ├── SKILL.md
+        └── references/          # 可选：量化参数表与扩展参考
+```
+
+## 安装与使用方式
+
+### 1. Antigravity / Gemini 工作区
+
+将整个 `skills/` 目录下的所需 Skill 软链接或复制到工作区 `.gemini/skills/` 目录：
+
+```bash
+mkdir -p /path/to/your-workspace/.gemini/skills
+cp -r skills/* /path/to/your-workspace/.gemini/skills/
+```
+
+### 2. Claude Code / 其他兼容 Agent Skills 规范的工具
+
+将 `skills/` 复制到对应项目的 `.claude/skills/` 或用户级 `~/.claude/skills/` 目录即可自动按 `name` 与 `description` 触发。
+
+### 3. 提示词调用示例
+
+- 原理图阶段：`请结合 PCB 布局、电源去耦、模拟/数字地与开尔文走线 Skill，审查当前原理图并补充布线预约束。`
+- PCB 阶段：`请按四层板叠层、回流路径、3W/20H、过孔扇出与铺铜 Skill 检查当前 PCB 布局走线方案。`
+
+## 已收录 Skill 索引
+
+| # | 专题板块 | Skill 目录 | 适用场景 | 状态 |
+|---|---------|-----------|---------|------|
+
+## 贡献与提交规范
+
+- 采用约定式提交（Conventional Commits）：`chore: ...`、`feat(skill): add <skill-name>`、`docs: ...`。
+- 新增或修订 Skill 请保持去平台化、命令式表达与双阶段结构。
+
+## 免责声明
+
+本仓库内容为通用硬件与 PCB 工程设计通识参考，具体产品的安全规范（如安规认证、高压爬电、车规/医疗标准）、阻抗叠层参数及极限载流设计请务必结合目标板厂工艺能力与实测/仿真结果最终确认。
