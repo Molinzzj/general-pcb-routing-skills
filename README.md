@@ -55,6 +55,7 @@ cp -r skills/* /path/to/your-workspace/.gemini/skills/
 | 4 | PCB 常见丝印标识 | [`skills/pcb-silkscreen-designators`](skills/pcb-silkscreen-designators/SKILL.md) | 原理图元件位号前缀统一、认证/无铅/ESD/环保丝印标识规范 | ✅ 已收录 |
 | 5 | PCB 布局设计指导 | [`skills/pcb-layout-guidance`](skills/pcb-layout-guidance/SKILL.md) | 原理图模块化分区、布局六原则、接口/晶振/去耦电容空间排布与常见错误审查 | ✅ 已收录 |
 | 6 | PCB 走线设计指导 | [`skills/pcb-routing-guidance`](skills/pcb-routing-guidance/SKILL.md) | 走线六要素、线宽优先级、先滤波后供电与十大常见走线缺陷纠偏 | ✅ 已收录 |
+| 7 | 四层板叠层与布局 | [`skills/pcb-four-layer-stackup-layout`](skills/pcb-four-layer-stackup-layout/SKILL.md) | 四层板叠层方案、0.5oz 内层载流、特性阻抗/共面铺铜、蛇形等长与制造交付规范 | ✅ 已收录 |
 
 ## 贡献与提交规范
 
