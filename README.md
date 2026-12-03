@@ -77,6 +77,7 @@ cp -r skills/* /path/to/your-workspace/.gemini/skills/
 | 26 | PCB 泪滴设计 | [`skills/pcb-teardrop-design`](skills/pcb-teardrop-design/SKILL.md) | 细线宽过孔/焊盘制造容差与柔性板抗应力强化、高速差分与射频排除审查 | ✅ 已收录 |
 | 27 | 关键信号包地屏蔽 | [`skills/pcb-guard-trace-shielding`](skills/pcb-guard-trace-shielding/SKILL.md) | 晶振/时钟/敏感模拟线包地规划、杂散电容核算与密集地过孔设计 | ✅ 已收录 |
 | 28 | PCB 安全间距与DFM | [`skills/pcb-safety-spacing`](skills/pcb-safety-spacing/SKILL.md) | 原理图铜厚/高密冲突预判、PCB DRC间距基线(4~11.8mil)、标准孔径与20H平面内缩核查 | ✅ 已收录 |
+| 29 | PCB 天线区域过孔缝合 | [`skills/pcb-antenna-area-via-stitching`](skills/pcb-antenna-area-via-stitching/SKILL.md) | 原理图 RF 匹配/净空约束、50Ω 共面馈线与天线参考地缝合过孔排布 | ✅ 已收录 |
 
 ## 贡献与提交规范
 
