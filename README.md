@@ -76,6 +76,7 @@ cp -r skills/* /path/to/your-workspace/.gemini/skills/
 | 25 | 模拟地与数字地分区 | [`skills/pcb-agnd-dgnd-partitioning`](skills/pcb-agnd-dgnd-partitioning/SKILL.md) | 混合信号电路原理图接地规划、ADC 跨界布局与回流检查 | ✅ 已收录 |
 | 26 | PCB 泪滴设计 | [`skills/pcb-teardrop-design`](skills/pcb-teardrop-design/SKILL.md) | 细线宽过孔/焊盘制造容差与柔性板抗应力强化、高速差分与射频排除审查 | ✅ 已收录 |
 | 27 | 关键信号包地屏蔽 | [`skills/pcb-guard-trace-shielding`](skills/pcb-guard-trace-shielding/SKILL.md) | 晶振/时钟/敏感模拟线包地规划、杂散电容核算与密集地过孔设计 | ✅ 已收录 |
+| 28 | PCB 安全间距与DFM | [`skills/pcb-safety-spacing`](skills/pcb-safety-spacing/SKILL.md) | 原理图铜厚/高密冲突预判、PCB DRC间距基线(4~11.8mil)、标准孔径与20H平面内缩核查 | ✅ 已收录 |
 
 ## 贡献与提交规范
 
