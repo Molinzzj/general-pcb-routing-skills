@@ -72,6 +72,7 @@ cp -r skills/* /path/to/your-workspace/.gemini/skills/
 | 21 | PCB 网络分类与约束 | [`skills/pcb-net-classification`](skills/pcb-net-classification/SKILL.md) | 原理图 Net Class 分组、上下拉/收发器/安规标注与 PCB 规则建立 | ✅ 已收录 |
 | 22 | PCB 电流与线宽 | [`skills/pcb-current-trace-width`](skills/pcb-current-trace-width/SKILL.md) | 原理图大电流网络与铜厚预约束、PCB IPC-2152 线宽/温升核查与并联过孔数量计算 | ✅ 已收录 |
 | 23 | PCB 防立碑设计 | [`skills/pcb-tombstoning-prevention`](skills/pcb-tombstoning-prevention/SKILL.md) | 小封装阻容原理图约束、焊盘对称设计、走线与铺铜热均衡审查 | ✅ 已收录 |
+| 24 | PCB 过孔盖油与开窗 | [`skills/pcb-via-tenting-and-opening`](skills/pcb-via-tenting-and-opening/SKILL.md) | 原理图测试/散热过孔规划、阻焊扩展计算及 PCB DFM/Gerber 审查 | ✅ 已收录 |
 
 ## 贡献与提交规范
 
