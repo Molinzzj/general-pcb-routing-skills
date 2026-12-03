@@ -56,6 +56,7 @@ cp -r skills/* /path/to/your-workspace/.gemini/skills/
 | 5 | PCB 布局设计指导 | [`skills/pcb-layout-guidance`](skills/pcb-layout-guidance/SKILL.md) | 原理图模块化分区、布局六原则、接口/晶振/去耦电容空间排布与常见错误审查 | ✅ 已收录 |
 | 6 | PCB 走线设计指导 | [`skills/pcb-routing-guidance`](skills/pcb-routing-guidance/SKILL.md) | 走线六要素、线宽优先级、先滤波后供电与十大常见走线缺陷纠偏 | ✅ 已收录 |
 | 7 | 四层板叠层与布局 | [`skills/pcb-four-layer-stackup-layout`](skills/pcb-four-layer-stackup-layout/SKILL.md) | 四层板叠层方案、0.5oz 内层载流、特性阻抗/共面铺铜、蛇形等长与制造交付规范 | ✅ 已收录 |
+| 8 | PCB 3W 与 20H 规则 | [`skills/pcb-3w-20h-rules`](skills/pcb-3w-20h-rules/SKILL.md) | 2W/3W/10W 信号串扰隔离间距、蛇形线间距与 20H/100H 电源平面内缩规范 | ✅ 已收录 |
 
 ## 贡献与提交规范
 
