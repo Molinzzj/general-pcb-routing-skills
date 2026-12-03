@@ -75,6 +75,7 @@ cp -r skills/* /path/to/your-workspace/.gemini/skills/
 | 24 | PCB 过孔盖油与开窗 | [`skills/pcb-via-tenting-and-opening`](skills/pcb-via-tenting-and-opening/SKILL.md) | 原理图测试/散热过孔规划、阻焊扩展计算及 PCB DFM/Gerber 审查 | ✅ 已收录 |
 | 25 | 模拟地与数字地分区 | [`skills/pcb-agnd-dgnd-partitioning`](skills/pcb-agnd-dgnd-partitioning/SKILL.md) | 混合信号电路原理图接地规划、ADC 跨界布局与回流检查 | ✅ 已收录 |
 | 26 | PCB 泪滴设计 | [`skills/pcb-teardrop-design`](skills/pcb-teardrop-design/SKILL.md) | 细线宽过孔/焊盘制造容差与柔性板抗应力强化、高速差分与射频排除审查 | ✅ 已收录 |
+| 27 | 关键信号包地屏蔽 | [`skills/pcb-guard-trace-shielding`](skills/pcb-guard-trace-shielding/SKILL.md) | 晶振/时钟/敏感模拟线包地规划、杂散电容核算与密集地过孔设计 | ✅ 已收录 |
 
 ## 贡献与提交规范
 
