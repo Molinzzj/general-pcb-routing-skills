@@ -64,6 +64,7 @@ cp -r skills/* /path/to/your-workspace/.gemini/skills/
 | 13 | PCB 铺铜战略与尖角防护 | [`skills/pcb-copper-pour-strategy`](skills/pcb-copper-pour-strategy/SKILL.md) | 原理图散热/阻抗/高压预约束、铺铜回流规划、两层板顶层铺铜决策及尖角铜箔消除 | ✅ 已收录 |
 | 14 | PCB 开尔文走线 | [`skills/pcb-kelvin-connection`](skills/pcb-kelvin-connection/SKILL.md) | 原理图高/低侧采样与差分网络预留、毫欧级采样电阻四线分离走线审查 | ✅ 已收录 |
 | 15 | PCB 电容过孔扇出 | [`skills/pcb-capacitor-via-fanout`](skills/pcb-capacitor-via-fanout/SKILL.md) | 原理图去耦电容归属标注、滤波顺序规划及 PCB 去耦电容过孔扇出与 PI 审查 | ✅ 已收录 |
+| 16 | PCB 热焊盘与散热过孔 | [`skills/pcb-thermal-pad-and-vias`](skills/pcb-thermal-pad-and-vias/SKILL.md) | 原理图裸露焊盘网络确认与散热标注、PCB QFN/功率器件热焊盘过孔阵列与防漏锡工艺选型 | ✅ 已收录 |
 
 ## 贡献与提交规范
 
